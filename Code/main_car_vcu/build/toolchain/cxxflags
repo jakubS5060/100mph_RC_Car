@@ -1,0 +1,6 @@
+-mlongcalls
+-fno-builtin-memcpy
+-fno-builtin-memset
+-fno-builtin-bzero
+"-specs=C:/Projects/RC_Car/RC_Code/ESP/crsf_rx_test/build/specs/picolibc.specs"
+-fno-rtti

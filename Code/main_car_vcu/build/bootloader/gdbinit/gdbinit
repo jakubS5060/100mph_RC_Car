@@ -1,0 +1,2 @@
+source C:/Projects/RC_Car/RC_Code/ESP/crsf_rx_test/build/bootloader/gdbinit/symbols
+source C:/Projects/RC_Car/RC_Code/ESP/crsf_rx_test/build/bootloader/gdbinit/connect
