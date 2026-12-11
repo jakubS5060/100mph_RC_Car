@@ -4,17 +4,18 @@
 
 This project is a custom-built 1/10 RC car designed with the goal of reaching 100mph. It contains considerable electrical and mechanical constraints and features, prioritizing speed and safety.
 
+(add current car pic here)
 
 
-###### **Mechanical Architecture Summary:**
-
-
-
-
+### Mechanical Architecture Summary:
 
 
 
-###### **Electrical Architecture Summary:**
+
+
+
+
+### Electrical Architecture Summary:
 
 
 
@@ -22,5 +23,5 @@ The battery pack is made from Li 18650 cells in series to supply an around 5400 
 
 
 
-Individual overviews and details of each electrical section will be described upon confirming functionality following testing.
+Individual overviews and details of each electrical section will be added upon confirming functionality following testing.
 
