@@ -9,7 +9,7 @@ This project is a custom-built 1/10 RC car designed with the goal of reaching 10
 
 ### Mechanical Architecture Summary:
 
-
+(add similar basic overview is electrical)
 
 
 
