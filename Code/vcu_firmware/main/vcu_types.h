@@ -23,7 +23,7 @@ extern "C" {
  * --------------------------------------------------------------------------------------------- */
 /* CHECKED: yes, this is the right approach. One struct holds the latest reading of every sensor, and the
  * main loop passes a pointer to it to the functions that need it. CHANGES: every field now has its unit in
- * its name
+ * its name */
 
 /* Bits for "valid": a sensor that is unplugged, out of range or not yet read must NOT be treated as a real
  * measurement of zero. Example: a missing temperature sensor would otherwise read 0 C and look perfectly safe. */
