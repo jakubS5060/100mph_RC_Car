@@ -5312,7 +5312,7 @@
 	)
 	(text "VCU_ERROR needs around 1s delay before going low. \nVt- around 1.65V, around 0.6V hysteresis.\n\nGoing from 3.3V to 1.65V\nV(t) = V0e^-t/RC, set R = 100000\nC = t/(Rln((V(t)/V0))\nC = -1/(100000*ln(1.65/3.3))\nC = 14.427uF =~ 22uF\nWill take a bit over a second, can make R less than 100k,\nor lower C to 10uF and increase R a bit. Values are changeable\nNeed to scope IC itself to see exact trigger point to plan timing"
 		(exclude_from_sim no)
-		(at 46.736 140.716 0)
+		(at 45.72 138.43 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5437,7 +5437,7 @@
 		)
 		(uuid "e83452ad-73c1-4fbb-a6a4-090936a12e54")
 	)
-	(text "Schmitt Buffer Level Shifter"
+	(text "Schmitt Buffer Level Shifters"
 		(exclude_from_sim no)
 		(at 85.344 139.954 0)
 		(effects
