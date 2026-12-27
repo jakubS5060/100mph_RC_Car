@@ -4,7 +4,8 @@
 
 This project is a custom-built 1/10 RC car designed with the goal of reaching 100mph. It contains considerable electrical and mechanical constraints and features, prioritizing speed and safety.
 
-(add current car pic here)
+<img src="Documents_and_References/RC_Car_Model_V1.png" alt="RC_Car_Model_V1" style = "width: 80%">
+
 
 
 ### Mechanical Architecture Summary:
