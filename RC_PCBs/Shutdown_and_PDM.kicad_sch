@@ -592,6 +592,172 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:D_Zener"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Zener"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Zener diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Zener_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Zener_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:Fuse"
 			(pin_numbers
 				(hide yes)
@@ -5682,7 +5848,7 @@
 	)
 	(text "Can also use op amp \nGBW cutoff frequency \nwith no RC filter if want\nto sample at higher rates.\n\nOr use current-feedback amp"
 		(exclude_from_sim no)
-		(at 131.064 109.474 0)
+		(at 132.842 119.634 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5847,7 +6013,7 @@
 	)
 	(text "low ESR, electo, 50V cap"
 		(exclude_from_sim no)
-		(at 130.048 50.038 0)
+		(at 45.466 40.132 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6148,12 +6314,6 @@
 		(uuid "5992fdaf-5c24-4195-aa50-573696368a69")
 	)
 	(junction
-		(at 87.63 105.41)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "59fb57c8-b1e8-494a-b943-1f3de921e465")
-	)
-	(junction
 		(at 300.99 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6280,10 +6440,22 @@
 		(uuid "99f4da99-830f-4d6d-a6cc-75f9cddd8415")
 	)
 	(junction
+		(at 87.63 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9b5daf14-9909-41ac-a981-63a102edc611")
+	)
+	(junction
 		(at 36.83 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a4e4daf9-dfdd-4dfe-b42d-3b1c57ef4fba")
+	)
+	(junction
+		(at 106.68 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a5ab3ee8-644d-456d-8270-a827b64454fa")
 	)
 	(junction
 		(at 46.99 186.69)
@@ -6442,10 +6614,10 @@
 		(uuid "efff4d25-a716-4307-a376-851f214d599e")
 	)
 	(junction
-		(at 106.68 105.41)
+		(at 106.68 115.57)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f429a07c-79bd-4f65-8164-552fb9cf77e5")
+		(uuid "f1447f2d-cb37-4c0a-a870-a79d4ed2721d")
 	)
 	(junction
 		(at 233.68 130.81)
@@ -6619,16 +6791,6 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 105.41) (xy 113.03 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0a483417-23c6-4ecd-beda-ec225e3f92ee")
-	)
-	(wire
-		(pts
 			(xy 176.53 121.92) (xy 187.96 121.92)
 		)
 		(stroke
@@ -6739,6 +6901,16 @@
 	)
 	(wire
 		(pts
+			(xy 87.63 113.03) (xy 87.63 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a9c3c0d-9db1-4c9d-aaf8-d5ba013c0a31")
+	)
+	(wire
+		(pts
 			(xy 30.48 186.69) (xy 39.37 186.69)
 		)
 		(stroke
@@ -6769,7 +6941,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 36.83) (xy 125.73 36.83)
+			(xy 104.14 38.1) (xy 118.11 38.1)
 		)
 		(stroke
 			(width 0)
@@ -6889,7 +7061,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 39.37) (xy 125.73 39.37)
+			(xy 101.6 40.64) (xy 118.11 40.64)
 		)
 		(stroke
 			(width 0)
@@ -7329,7 +7501,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 105.41) (xy 106.68 105.41)
+			(xy 102.87 105.41) (xy 106.68 105.41)
 		)
 		(stroke
 			(width 0)
@@ -7689,7 +7861,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 41.91) (xy 125.73 41.91)
+			(xy 104.14 43.18) (xy 118.11 43.18)
 		)
 		(stroke
 			(width 0)
@@ -8059,7 +8231,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 41.91) (xy 138.43 41.91)
+			(xy 133.35 43.18) (xy 130.81 43.18)
 		)
 		(stroke
 			(width 0)
@@ -8279,6 +8451,16 @@
 	)
 	(wire
 		(pts
+			(xy 106.68 105.41) (xy 111.76 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfd86e57-5b30-47e6-a826-b2367aac3015")
+	)
+	(wire
+		(pts
 			(xy 39.37 175.26) (xy 59.69 175.26)
 		)
 		(stroke
@@ -8399,6 +8581,16 @@
 	)
 	(wire
 		(pts
+			(xy 106.68 115.57) (xy 106.68 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbc42091-2954-4ea0-8112-bf10e652b937")
+	)
+	(wire
+		(pts
 			(xy 100.33 63.5) (xy 123.19 63.5)
 		)
 		(stroke
@@ -8409,7 +8601,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 105.41) (xy 93.98 105.41)
+			(xy 87.63 105.41) (xy 95.25 105.41)
 		)
 		(stroke
 			(width 0)
@@ -8879,6 +9071,16 @@
 	)
 	(wire
 		(pts
+			(xy 87.63 115.57) (xy 106.68 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4f4af7d-bc78-4382-aa16-26d196e7abe7")
+	)
+	(wire
+		(pts
 			(xy 113.03 212.09) (xy 119.38 212.09)
 		)
 		(stroke
@@ -9071,7 +9273,7 @@
 		(uuid "2bdd7868-e89a-4140-880c-a6219ebce722")
 	)
 	(label "VCU_ERROR"
-		(at 111.76 41.91 0)
+		(at 104.14 43.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9102,7 +9304,7 @@
 		(uuid "48b6ad45-e912-44c6-83d3-ccca45a9a6c2")
 	)
 	(label "VCU_MOTOR_EN_IN"
-		(at 109.22 39.37 0)
+		(at 101.6 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9112,7 +9314,7 @@
 		(uuid "498edb8f-ab11-42fe-83b8-6f66c0568044")
 	)
 	(label "VCU_FAULT_IN"
-		(at 111.76 36.83 0)
+		(at 104.14 38.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9266,8 +9468,8 @@
 		)
 		(uuid "f4a4ff66-6083-495f-9bf3-5fea92c3646f")
 	)
-	(label "I_Out"
-		(at 140.97 41.91 0)
+	(label "CURRENT_OUT"
+		(at 133.35 43.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9276,8 +9478,8 @@
 		)
 		(uuid "f784e079-36a8-43ac-9363-b01b677f6140")
 	)
-	(label "I_Out"
-		(at 113.03 105.41 0)
+	(label "CURRENT_OUT"
+		(at 111.76 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9841,7 +10043,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 106.68 113.03 0)
+		(at 106.68 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9852,7 +10054,7 @@
 		(fields_autoplaced yes)
 		(uuid "0bae30ab-680f-4935-8731-766e7c5cbcb8")
 		(property "Reference" "#PWR033"
-			(at 106.68 119.38 0)
+			(at 106.68 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9863,7 +10065,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 106.68 118.11 0)
+			(at 106.68 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9873,7 +10075,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 106.68 113.03 0)
+			(at 106.68 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9884,7 +10086,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 113.03 0)
+			(at 106.68 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9895,7 +10097,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 106.68 113.03 0)
+			(at 106.68 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13237,7 +13439,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 97.79 105.41 90)
+		(at 99.06 105.41 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13247,7 +13449,7 @@
 		(dnp no)
 		(uuid "69c3ae1e-c2ee-4381-9592-d92973d0ced7")
 		(property "Reference" "R29"
-			(at 99.822 103.124 90)
+			(at 101.092 103.124 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13258,7 +13460,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 99.314 100.584 90)
+			(at 100.584 100.584 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13269,7 +13471,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 97.79 107.188 90)
+			(at 99.06 107.188 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13280,7 +13482,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 97.79 105.41 0)
+			(at 99.06 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13291,7 +13493,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 97.79 105.41 0)
+			(at 99.06 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15015,6 +15217,88 @@
 			(project "Shutdown_and_PDM"
 				(path "/aea78a8a-0bc8-4c89-96ee-68907396f6eb"
 					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Zener")
+		(at 87.63 109.22 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ae201522-4213-426e-ab35-4c7cc5f4fea0")
+		(property "Reference" "D3"
+			(at 90.17 107.9499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "3V Clamp"
+			(at 90.17 110.4899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_0603_1608Metric"
+			(at 87.63 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 87.63 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Zener diode"
+			(at 87.63 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7f9a5db2-f997-4242-a82e-fcef95b9944c")
+		)
+		(pin "2"
+			(uuid "ec2ec0d8-6602-473b-b4b0-f44007713afc")
+		)
+		(instances
+			(project "Shutdown_and_PDM"
+				(path "/aea78a8a-0bc8-4c89-96ee-68907396f6eb"
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -17523,7 +17807,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_02x03_Counter_Clockwise")
-		(at 130.81 39.37 0)
+		(at 123.19 40.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17534,7 +17818,7 @@
 		(fields_autoplaced yes)
 		(uuid "e58019b2-e343-45bd-8963-d094a68cbb6b")
 		(property "Reference" "J3"
-			(at 132.08 30.48 0)
+			(at 124.46 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17544,7 +17828,7 @@
 			)
 		)
 		(property "Value" "Conn_02x03_Counter_Clockwise"
-			(at 132.08 33.02 0)
+			(at 124.46 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17554,7 +17838,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 130.81 39.37 0)
+			(at 123.19 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17565,7 +17849,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 130.81 39.37 0)
+			(at 123.19 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17576,7 +17860,7 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x03, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 130.81 39.37 0)
+			(at 123.19 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
