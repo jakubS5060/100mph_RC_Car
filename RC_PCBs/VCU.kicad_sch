@@ -5312,7 +5312,7 @@
 	)
 	(text "VCU_ERROR needs around 1s delay before going low. \nVt- around 1.65V, around 0.6V hysteresis.\n\nGoing from 3.3V to 1.65V\nV(t) = V0e^-t/RC, set R = 100000\nC = t/(Rln((V(t)/V0))\nC = -1/(100000*ln(1.65/3.3))\nC = 14.427uF =~ 22uF\nWill take a bit over a second, can make R less than 100k,\nor lower C to 10uF and increase R a bit. Values are changeable\nNeed to scope IC itself to see exact trigger point to plan timing"
 		(exclude_from_sim no)
-		(at 45.72 138.43 0)
+		(at 45.212 139.7 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5407,7 +5407,7 @@
 	)
 	(text "PWM outputs might have\nto be level shifted on board first.\nWill be determined by testing"
 		(exclude_from_sim no)
-		(at 284.734 30.988 0)
+		(at 311.658 31.242 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5508,6 +5508,12 @@
 		(uuid "76293e8e-4642-4ced-9297-bcac1c3a1ced")
 	)
 	(junction
+		(at 270.51 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7760523b-4c14-4d7f-b886-9babf587536c")
+	)
+	(junction
 		(at 240.03 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5520,10 +5526,22 @@
 		(uuid "81f513a5-7b05-4b4d-acff-2967e38ecd6d")
 	)
 	(junction
+		(at 279.4 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8266bb0d-8fe1-453b-9e91-27ec0efaee2f")
+	)
+	(junction
 		(at 53.34 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9093c33c-0dbb-4e2e-833c-f82f2e5cdb45")
+	)
+	(junction
+		(at 275.59 22.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "97041000-4c3f-4f8e-99e0-7544643ced89")
 	)
 	(junction
 		(at 63.5 72.39)
@@ -5542,6 +5560,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b23935e6-6ad8-4908-bb71-a0d973cded7d")
+	)
+	(junction
+		(at 270.51 22.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b9a6fd5d-c2ea-4f71-9c1d-0f03d1862589")
 	)
 	(junction
 		(at 157.48 78.74)
@@ -5596,6 +5620,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "eba7af41-de8a-46ac-9af7-3ca38f0bee11")
+	)
+	(junction
+		(at 266.7 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ecf4a50b-f791-4e1e-918d-b6172c224fa7")
 	)
 	(no_connect
 		(at 52.07 45.72)
@@ -5652,6 +5682,16 @@
 			(type default)
 		)
 		(uuid "01edff77-1341-47b5-b784-616a2492ac85")
+	)
+	(wire
+		(pts
+			(xy 270.51 22.86) (xy 266.7 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "022286c7-f24d-4e8d-a273-0198bedd4356")
 	)
 	(wire
 		(pts
@@ -5735,6 +5775,16 @@
 	)
 	(wire
 		(pts
+			(xy 279.4 35.56) (xy 279.4 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0de0ddd7-b234-44e8-9669-f484508e792a")
+	)
+	(wire
+		(pts
 			(xy 250.19 33.02) (xy 252.73 33.02)
 		)
 		(stroke
@@ -5782,6 +5832,16 @@
 			(type default)
 		)
 		(uuid "12380d4d-be50-4c3e-abda-1d7ecc175e0e")
+	)
+	(wire
+		(pts
+			(xy 266.7 30.48) (xy 283.21 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13d307ab-fc0d-45c1-9981-32cd08bc07f4")
 	)
 	(wire
 		(pts
@@ -5852,6 +5912,16 @@
 			(type default)
 		)
 		(uuid "2598eab5-a8ad-4b9e-b9a1-7f2be54d8295")
+	)
+	(wire
+		(pts
+			(xy 275.59 22.86) (xy 270.51 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "263cce82-60ff-4a2e-b3c6-339cd911bd02")
 	)
 	(wire
 		(pts
@@ -6115,6 +6185,16 @@
 	)
 	(wire
 		(pts
+			(xy 275.59 22.86) (xy 279.4 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bc78548-b25e-42ca-bd5a-962523bc44bb")
+	)
+	(wire
+		(pts
 			(xy 53.34 58.42) (xy 53.34 55.88)
 		)
 		(stroke
@@ -6255,7 +6335,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 30.48) (xy 252.73 30.48)
+			(xy 250.19 30.48) (xy 266.7 30.48)
 		)
 		(stroke
 			(width 0)
@@ -6465,6 +6545,16 @@
 	)
 	(wire
 		(pts
+			(xy 279.4 43.18) (xy 287.02 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99082b5e-5607-4220-8803-b2f9ca03a763")
+	)
+	(wire
+		(pts
 			(xy 224.79 48.26) (xy 237.49 48.26)
 		)
 		(stroke
@@ -6505,7 +6595,7 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 162.56) (xy 240.03 166.37)
+			(xy 240.03 162.56) (xy 240.03 163.83)
 		)
 		(stroke
 			(width 0)
@@ -6615,16 +6705,6 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 40.64) (xy 252.73 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "afb3f1f6-b72c-48a9-a59b-ef565dcbd81a")
-	)
-	(wire
-		(pts
 			(xy 161.29 40.64) (xy 171.45 40.64)
 		)
 		(stroke
@@ -6645,7 +6725,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 43.18) (xy 252.73 43.18)
+			(xy 250.19 43.18) (xy 279.4 43.18)
 		)
 		(stroke
 			(width 0)
@@ -6662,6 +6742,16 @@
 			(type default)
 		)
 		(uuid "b3e953a2-d710-4bcd-a866-dfb5244ed9b1")
+	)
+	(wire
+		(pts
+			(xy 275.59 21.59) (xy 275.59 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7b4491b-c1a2-4287-be5c-6aff33a3fc24")
 	)
 	(wire
 		(pts
@@ -6752,6 +6842,16 @@
 			(type default)
 		)
 		(uuid "bfe617a2-e582-4e8f-85cf-31add77662ff")
+	)
+	(wire
+		(pts
+			(xy 250.19 40.64) (xy 270.51 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0371701-bbc4-4b55-be9e-83aeafa56ad6")
 	)
 	(wire
 		(pts
@@ -6882,6 +6982,26 @@
 			(type default)
 		)
 		(uuid "e00324e7-287a-4068-9d4a-347aa2c8fcae")
+	)
+	(wire
+		(pts
+			(xy 270.51 40.64) (xy 287.02 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0521b8b-08e8-494f-b896-bb4f7ecd85a8")
+	)
+	(wire
+		(pts
+			(xy 270.51 22.86) (xy 270.51 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3a041e5-19cc-4d3c-81e2-c0a57832af6c")
 	)
 	(wire
 		(pts
@@ -7074,7 +7194,7 @@
 		(uuid "1de737e1-b884-4b62-a65c-7938c0e7ae0b")
 	)
 	(label "TOF_SCL"
-		(at 252.73 43.18 0)
+		(at 287.02 43.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7204,7 +7324,7 @@
 		(uuid "8f5973b7-2717-4a4e-9bfb-15b7dae65e46")
 	)
 	(label "HALL_SPEED"
-		(at 252.73 30.48 0)
+		(at 283.21 30.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7294,7 +7414,7 @@
 		(uuid "be70f68f-601b-422b-84a1-d0c6c389323a")
 	)
 	(label "TOF_SDA"
-		(at 252.73 40.64 0)
+		(at 287.02 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8238,6 +8358,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 279.4 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2066fd86-627c-4be8-b75c-4c4d4909fde9")
+		(property "Reference" "R15"
+			(at 281.94 38.0999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 281.94 40.6399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 277.622 39.37 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 279.4 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 279.4 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "63bc4507-2863-4e82-a34c-97e7d49e1abc")
+		)
+		(pin "2"
+			(uuid "69e18575-df9c-4ad5-93a5-785a414c600c")
+		)
+		(instances
+			(project "VCU"
+				(path "/5829c334-db1f-46fe-a29b-2ec490f3c7df"
+					(reference "R15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 97.79 104.14 0)
 		(unit 1)
@@ -8701,6 +8903,84 @@
 			(project "VCU"
 				(path "/5829c334-db1f-46fe-a29b-2ec490f3c7df"
 					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 275.59 21.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "29bbc915-625e-4f6a-a797-45df1c2de1b0")
+		(property "Reference" "#PWR030"
+			(at 275.59 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 275.59 16.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 275.59 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 275.59 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 275.59 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2a2af408-ef07-4ede-990e-bc39e588a830")
+		)
+		(instances
+			(project "VCU"
+				(path "/5829c334-db1f-46fe-a29b-2ec490f3c7df"
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -11441,6 +11721,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 266.7 26.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a80cc1eb-7a7d-41e9-a7d3-538d429aea44")
+		(property "Reference" "R13"
+			(at 260.858 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 260.858 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 264.922 26.67 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 266.7 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 266.7 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f9509b70-57ef-4bd7-9cef-42115e480612")
+		)
+		(pin "2"
+			(uuid "bb5f2839-5d91-4bc6-9e46-fa36184692ca")
+		)
+		(instances
+			(project "VCU"
+				(path "/5829c334-db1f-46fe-a29b-2ec490f3c7df"
+					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 74.93 171.45 0)
 		(unit 1)
@@ -11599,7 +11960,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 240.03 166.37 0)
+		(at 240.03 163.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11610,7 +11971,7 @@
 		(fields_autoplaced yes)
 		(uuid "bbb00618-a975-48f2-8ba8-980a85b3fffb")
 		(property "Reference" "#PWR01"
-			(at 240.03 172.72 0)
+			(at 240.03 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11621,7 +11982,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 240.03 171.45 0)
+			(at 240.03 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11631,7 +11992,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 240.03 166.37 0)
+			(at 240.03 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11642,7 +12003,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 240.03 166.37 0)
+			(at 240.03 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11653,7 +12014,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 240.03 166.37 0)
+			(at 240.03 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13306,6 +13667,88 @@
 			(project "VCU"
 				(path "/5829c334-db1f-46fe-a29b-2ec490f3c7df"
 					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 270.51 36.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f40209ab-50fc-46cf-8fc1-073152683b7b")
+		(property "Reference" "R14"
+			(at 273.05 35.5599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 273.05 38.0999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 268.732 36.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 270.51 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 270.51 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dd31f9b3-8f9e-4f34-b883-3d90a9d22b73")
+		)
+		(pin "2"
+			(uuid "391bcc71-1c29-4420-92a8-cdb84cca8a82")
+		)
+		(instances
+			(project "VCU"
+				(path "/5829c334-db1f-46fe-a29b-2ec490f3c7df"
+					(reference "R14")
 					(unit 1)
 				)
 			)
