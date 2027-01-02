@@ -34,7 +34,7 @@ void app_main(void)
         .flow_ctrl = UART_HW_FLOWCTRL_DISABLE,
         .source_clk = UART_SCLK_DEFAULT,
     };
-    ESP_ERROR_CHECK(uart_driver_install(CRSF_UART_NUM, 1024 /*rx buffer*/, 0 /*no tx buffer*/, 0, NULL, 0));
+    ESP_ERROR_CHECK(uart_driver_install(CRSF_UART_NUM, 1024 /*rx buffer*/, 1024 /*0 if no tx buffer*/, 0, NULL, 0));
     ESP_ERROR_CHECK(uart_param_config(CRSF_UART_NUM, &cfg));
     ESP_ERROR_CHECK(uart_set_pin(CRSF_UART_NUM, PIN_CRSF_TX, PIN_CRSF_RX, UART_PIN_NO_CHANGE, UART_PIN_NO_CHANGE));
 
@@ -49,6 +49,7 @@ void app_main(void)
     unsigned lq = 0, rssi_neg = 0;            /* link quality %, signal strength as dBm * -1 */
     uint32_t rc_in_window = 0, bytes_in_window = 0, rc_hz = 0, bytes_per_s = 0;
     int64_t window_start = esp_timer_get_time();
+    int64_t last_telemetry = window_start;
     int64_t last_print = window_start;
     uint8_t buf[128];
 
@@ -109,6 +110,15 @@ void app_main(void)
             } else if (parser.good_frames == 0) {
                 printf("  -> bytes arrive but none decode as CRSF (baud rate / protocol / signal problem)\n");
             }
+        }
+        /* 6) Telemetry out, once a second*/
+        if (now - last_telemetry >= 1000000) {
+            uint8_t frame[16];
+            size_t frame_len =
+                crsf_build_battery(frame, 2, 2, 12, 67);  //random test vals
+
+            uart_write_bytes(CRSF_UART_NUM, frame, frame_len);
+            last_telemetry = now;
         }
     }
 }
